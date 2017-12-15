@@ -9,4 +9,8 @@ The connection structure is peer to peer, as same as Netmeeting, and no central 
 The used network ports is 15811 for p2p talking and 5987 for VNC connection.Be aware if your network exists firewall 
 or other security devices.
 
-
+The screenshot is as below.
+You need to fill your name (the default value is the OS user name) and check your address first.
+Input the remote computer IP, just the same as using Netmeeting when you would like to join a meeting,
+or leave blank and start a meeting and wait for others join.
+![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/screen-2018.r3.jpg?raw=true)
