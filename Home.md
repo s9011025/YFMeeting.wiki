@@ -1,4 +1,4 @@
-YFMeeting is used to multi-user remote desktop sharing.
+YFMeeting is used for multi-user remote desktop sharing.
 It is an alternative to Netmeeting if you want to sharing desktop in a conference.
 
 YFMeeting adapts p2pChat (writing in Java [http://www.litesoft.org/p2pchat/](http://www.litesoft.org/p2pchat/)) 
