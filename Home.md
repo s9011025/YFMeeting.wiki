@@ -10,7 +10,7 @@ YFMeeting 套用p2pchat 及TightVNC達成點對點資訊交換及桌面分享功
 
 ![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/screen-2018.r3.jpg?raw=true)
 
-YFMeeting is used for multi-user remote desktop sharing.
+YFMeeting is a multi-user remote desktop sharing tool in a conference.
 It would be an alternative to Netmeeting of sharing desktop function.
 
 YFMeeting applies p2pChat (writing in Java [http://www.litesoft.org/p2pchat/](http://www.litesoft.org/p2pchat/)) 
