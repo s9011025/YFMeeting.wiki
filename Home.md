@@ -14,6 +14,5 @@ Fill your name (the default value is the OS user name) and check your address fi
 Input the remote computer IP, just the same as using Netmeeting when you would like to join a meeting,
 or leave blank and start a meeting and wait for others join.
 
-The screenshot of YFMeeting:
 
 ![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/screen-2018.r3.jpg?raw=true)
