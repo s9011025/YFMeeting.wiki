@@ -8,6 +8,8 @@ YFMeeting使用 15811 及5987網路端口，若您的網路環境有防火牆等
 2. 輸入對方電腦IP，或是保持空白直接Start，提供我方IP 等待其他成員加入。
 3. 會議中可以按下Control 要求遠端控制；拉下Scale 可以調整遠端視窗大小。
 
+![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/screen-2018.r3.jpg?raw=true)
+
 YFMeeting is used for multi-user remote desktop sharing.
 It would be an alternative to Netmeeting of sharing desktop function.
 
