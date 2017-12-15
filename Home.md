@@ -15,4 +15,5 @@ Input the remote computer IP, just the same as using Netmeeting when you would l
 or leave blank and start a meeting and wait for others join.
 
 The screenshot of YFMeeting:
+
 ![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/screen-2018.r3.jpg?raw=true)
