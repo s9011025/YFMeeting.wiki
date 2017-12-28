@@ -4,6 +4,8 @@ YFMeeting 用於取代Netmeeting 內的桌面分享功能。
 YFMeeting 套用p2pchat (writing in Java [http://www.litesoft.org/p2pchat/](http://www.litesoft.org/p2pchat/))及TightVNC ([https://www.tightvnc.com/](https://www.tightvnc.com/))達成點對點資訊交換及桌面分享功能。
 執行時使用 15811 及5987網路端口，若您的網路環境有防火牆等安控設備，請注意排除。
 
+![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/screen-2018.r3.jpg?raw=true)
+
 操作步驟:
 1. 輸入您的名字或是使用自動帶入的主機登入帳號
 2. 輸入對方電腦IP，或是保持空白直接Start，提供我方IP 等待其他成員加入。
