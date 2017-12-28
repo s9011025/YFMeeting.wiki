@@ -9,7 +9,7 @@ YFMeeting 套用p2pchat (writing in Java [http://www.litesoft.org/p2pchat/](http
 2. 輸入對方電腦IP，或是保持空白直接Start，提供我方IP 等待其他成員加入。
 3. 會議中可以按下Control 要求遠端控制；拉下Scale 可以調整遠端視窗大小。
 
-![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/screen-2018.r3.jpg?raw=true)
+![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/yfmeetingCall.jpg?raw=true)
 
 YFMeeting is a multi-user remote desktop sharing tool in a conference.
 It would be an alternative to Netmeeting of sharing desktop function.
