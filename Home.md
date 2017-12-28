@@ -28,4 +28,4 @@ Steps:
 or leave blank and start a meeting and wait for others join.
 3. Click control to request remote control and drop down the scale to resize the remote screen.
 
-![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/screen-2018.r3.jpg?raw=true)
+![screenshot](https://github.com/s9011025/YFMeeting/blob/master/SCREENSHOTS/yfmeetingCall.jpg?raw=true)
